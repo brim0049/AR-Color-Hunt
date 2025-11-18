@@ -1,0 +1,25 @@
+# Unity - dossiers à ne pas suivre
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Pp]rofiles/
+
+# Fichiers utilisateur / IDE
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# Unity generated
+[Aa]ssets/Plugins/Android/*/gradle/
+[Aa]ssets/Plugins/Android/*/bin/
+[Aa]ssets/Plugins/Android/*/obj/
+
+# Autres caches
+.utmp/
